@@ -68,4 +68,4 @@ Questions, bugs and ideas: [open an issue](https://github.com/andrjucha7/TokenVo
 ## License
 
 MIT, see [`LICENSE`](LICENSE). The voice model and the voices keep their own licences (above).
-nest test: added by a nest thread (pi).
+nest test: added by a nest thread (pi), edited by a follow-up.
